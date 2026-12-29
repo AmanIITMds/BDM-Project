@@ -1,0 +1,45 @@
+{
+  "rows": 848,
+  "days": 60,
+  "missing": [
+    "2025-05-06",
+    "2025-05-16",
+    "2025-05-26"
+  ],
+  "sales": 17004546.09,
+  "products": 33,
+  "top3": 65.947,
+  "duplicates": 0,
+  "start": "2025-04-01",
+  "end": "2025-05-30",
+  "groups": {
+    "A": {
+      "products": 3,
+      "revenue": 11213965.41
+    },
+    "B": {
+      "products": 2,
+      "revenue": 3293164.9
+    },
+    "C": {
+      "products": 28,
+      "revenue": 2497415.78
+    }
+  },
+  "series": 41,
+  "customer_data": false,
+  "backtest": {
+    "lead_days": 2,
+    "target_pct": 90,
+    "windows": 451,
+    "covered": 432,
+    "unbuffered": 379,
+    "zero_actual_series": 18,
+    "median_wape_pct": {
+      "Recent mean": 98.611,
+      "Last week": 98.718,
+      "Weekday mean": 100.0,
+      "Smoothing": 103.496
+    }
+  }
+}

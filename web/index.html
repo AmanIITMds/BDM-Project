@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DairyIQ · Sales and supply</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#133b35;font:15px/1.5 Arial,sans-serif}
+header{background:#103e36;color:white}main,.bar{max-width:1140px;margin:auto;padding:0 24px}
+.bar,.row,nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.bar,.row{justify-content:space-between}
+.bar{padding-block:18px}.logo{font-size:24px;font-weight:bold;letter-spacing:-1px}.logo span{color:#c6ed88}
+button,select,input{font:inherit;border-radius:8px;padding:8px 13px;border:1px solid #cfdbd4;color:inherit;background:white;max-width:100%}
+button{border:0;color:#d6e6db;background:transparent;cursor:pointer}button.active{background:#c6ed88;color:#123e36}
+main{padding-block:34px}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-1.6px}
+h2{font-size:18px;margin-bottom:14px}p,small,label,th{color:#536d65}small{font-size:13px}
+.grid,.metrics{display:grid;gap:16px;margin:21px 0;grid-template-columns:1.35fr 1fr}
+.metrics{grid-template-columns:repeat(4,1fr)}article{background:white;border:1px solid #dce6df;border-radius:15px;padding:22px;min-width:0;overflow:auto}
+strong{display:block;font-size:clamp(19px,2.2vw,30px);letter-spacing:-1px;margin-top:7px}
+.tag{background:#e2eee5;border-radius:6px;padding:6px 10px;font-size:12px;letter-spacing:1px;font-weight:bold}
+.demo{background:#ffebbb;color:#744c08}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:14px}
+th,td{text-align:right;padding:11px 6px;border-bottom:1px solid #e8eeea}th:first-child,td:first-child{text-align:left}
+th{font-size:12px}tr:last-child td{border:0}.track{background:#edf2ed;border-radius:5px;margin:6px 0 16px;overflow:hidden}
+.fill{height:12px;background:#178570;border-radius:5px}.accent{background:#123f37;color:white}.accent p,.accent small{color:#c2ddd0}
+.accent strong{color:#ceef94;font-size:40px}.accent .track{background:#3d625b}.accent .fill{background:#c6ed88}
+.note{padding:16px;background:#e5eee6;border-radius:10px;margin:16px 0}
+label{display:inline-grid;gap:4px;font-size:13px;min-width:0}svg{width:100%;display:block}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}article{padding:15px}nav{gap:2px}button{padding:7px;font-size:13px}main,.bar{padding-inline:14px}}
+</style></head>
+<body><header><div class="bar"><div class="logo">◒ &nbsp;Dairy<span>IQ</span></div>
+<nav><button class="active">Case study</button><button>Sales</button><button>Forecast</button><button>Inventory</button><button>Customers</button></nav></div></header>
+<main id="main" aria-live="polite">Loading sales analysis…</main>
+<script src="dashboard.js"></script></body></html>
